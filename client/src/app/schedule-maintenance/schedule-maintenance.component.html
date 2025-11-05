@@ -1,1 +1,144 @@
-//todo: complete missing code..
+<div class="container mt-4">
+  <div class="info-box mb-4">
+    <span class="info-text">Schedule Maintenance of Equipment</span>
+  </div>
+
+  <form [formGroup]="itemForm" (ngSubmit)="onSubmit()">
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Hospitals<span class="text-danger">*</span></label>
+        <select
+          class="form-control form-select"
+          formControlName="hospitalId"
+          (change)="onHospitalSelect()"
+        >
+          <option value="">Please Choose</option>
+          <option
+            *ngFor="let hospital of hospitalList"
+            [value]="hospital.id"
+          >
+            {{ hospital.name }} - {{ hospital.location }}
+          </option>
+        </select>
+        <div
+          *ngIf="
+            itemForm.get('hospitalId')?.touched &&
+            itemForm.get('hospitalId')?.errors?.['required']
+          "
+          class="text-danger"
+        >
+          Hospital is required.
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Scheduled Date<span class="text-danger">*</span></label>
+        <input
+          type="date"
+          class="form-control"
+          formControlName="scheduledDate"
+          [min]="today"
+        />
+        <div
+          *ngIf="
+            itemForm.get('scheduledDate')?.touched &&
+            itemForm.get('scheduledDate')?.errors?.['required']
+          "
+          class="text-danger"
+        >
+          Scheduled date is required.
+        </div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Equipment<span class="text-danger">*</span></label>
+        <select
+          class="form-control form-select"
+          formControlName="equipmentId"
+        >
+          <option value="">Please Choose</option>
+          <option
+            *ngFor="let equipment of equipmentList"
+            [value]="equipment.id"
+          >
+            {{ equipment.name }}
+          </option>
+        </select>
+        <div
+          *ngIf="
+            itemForm.get('equipmentId')?.touched &&
+            itemForm.get('equipmentId')?.errors?.['required']
+          "
+          class="text-danger"
+        >
+          Equipment is required.
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label class="form-label">Completed Date</label>
+        <input
+          type="date"
+          class="form-control form-control-defaulted not-allowed"
+          formControlName="completedDate"
+        />
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Description<span class="text-danger">*</span></label>
+      <input
+        type="text"
+        class="form-control"
+        formControlName="description"
+        placeholder="Enter details of scheduled work"
+      />
+      <div
+        *ngIf="
+          itemForm.get('description')?.touched &&
+          itemForm.get('description')?.errors?.['required']
+        "
+        class="text-danger"
+      >
+        Description is required.
+      </div>
+    </div>
+
+    <div class="mb-4">
+      <label class="form-label">Status<span class="text-danger">*</span></label>
+      <select class="form-control form-select" formControlName="status">
+        <option value="">Choose Status</option>
+        <option value="Initiated">Initiated</option>
+      </select>
+      <div
+        *ngIf="
+          itemForm.get('status')?.touched &&
+          itemForm.get('status')?.errors?.['required']
+        "
+        class="text-danger"
+      >
+        Status is required.
+      </div>
+    </div>
+
+    <button
+      type="submit"
+      class="btn btn-primary w-100"
+      [disabled]="itemForm.invalid"
+    >
+      Schedule Maintenance
+    </button>
+
+    <div *ngIf="showMessage" class="alert alert-success" role="alert">
+      {{ responseMessage }}
+    </div>
+  
+    <div *ngIf="showError" class="alert alert-danger" role="alert">
+      {{ errorMessage }}
+    </div>
+    
+  </form>
+
+</div>

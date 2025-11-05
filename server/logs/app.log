@@ -1,0 +1,271 @@
+2025-11-05 10:41:46.695  INFO 1799 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 1799 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 10:41:46.727  INFO 1799 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 10:41:46.911  INFO 1799 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-05 10:41:46.912  INFO 1799 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-05 10:41:48.970  INFO 1799 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 10:41:49.101  INFO 1799 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 117 ms. Found 5 JPA repository interfaces.
+2025-11-05 10:41:50.571  INFO 1799 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 10:41:50.604  INFO 1799 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 10:41:50.610  INFO 1799 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 10:41:50.743  INFO 1799 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 10:41:50.750  INFO 1799 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3829 ms
+2025-11-05 10:41:50.900  INFO 1799 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-05 10:41:51.804  INFO 1799 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-05 10:41:51.826  INFO 1799 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 10:41:52.142  INFO 1799 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 10:41:52.316  INFO 1799 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-11-05 10:41:52.653  INFO 1799 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-11-05 10:41:52.821  INFO 1799 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 10:41:54.473  INFO 1799 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 10:41:54.495  INFO 1799 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 10:41:55.429  WARN 1799 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 10:41:56.695  INFO 1799 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@72f3c809, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5da6256b, org.springframework.security.web.context.SecurityContextPersistenceFilter@4671df0b, org.springframework.security.web.header.HeaderWriterFilter@19346a2b, org.springframework.web.filter.CorsFilter@343e5ea2, org.springframework.security.web.authentication.logout.LogoutFilter@cf9891, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@684bc3f0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@329c5113, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5755d89e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@79fe39e8, org.springframework.security.web.session.SessionManagementFilter@1e79afef, org.springframework.security.web.access.ExceptionTranslationFilter@a38a264, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@e6c6b6e]
+2025-11-05 10:41:57.079  INFO 1799 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 10:41:57.226  INFO 1799 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 10:41:57.254  INFO 1799 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 11.767 seconds (JVM running for 12.995)
+2025-11-05 10:42:15.657  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-05 10:42:15.658  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-05 10:42:15.659  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-05 10:42:25.618  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.c.RegisterAndLoginController       : Login attempt for username: supplier
+2025-11-05 10:42:25.806  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.c.RegisterAndLoginController       : Login successful for username: supplier
+2025-11-05 10:42:29.556  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-05 10:42:35.408  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-5] c.w.m.controller.SupplierController      : Updating order ID 2 with status 'Delivered'
+2025-11-05 10:42:35.501  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-05 10:42:42.299  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.SupplierController      : Updating order ID 1 with status 'Pending'
+2025-11-05 10:42:42.418  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-05 10:42:54.488  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-10] c.w.m.controller.SupplierController      : Updating order ID 2 with status 'Shipped'
+2025-11-05 10:42:54.608  INFO 1799 --- [http-nio-0.0.0.0-5000-exec-9] c.w.m.controller.SupplierController      : Fetching all orders
+2025-11-05 11:31:08.467  INFO 1799 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 11:31:08.484  INFO 1799 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-05 11:31:08.524  INFO 1799 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-05 18:15:33.415  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:15:33.427  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:15:33.539  INFO 27107 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-05 18:15:33.539  INFO 27107 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-05 18:15:34.719  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:15:34.761  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:15:35.582  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:15:35.592  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:15:35.593  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:15:35.657  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:15:35.657  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2117 ms
+2025-11-05 18:15:35.685  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-05 18:15:35.907  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-05 18:15:35.914  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:15:35.994  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:15:36.052  INFO 27107 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-11-05 18:15:36.284  INFO 27107 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-11-05 18:15:36.447  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:15:38.090  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:15:38.100  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:15:38.691  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:15:39.401  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4514a960, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7138fe77, org.springframework.security.web.context.SecurityContextPersistenceFilter@46335611, org.springframework.security.web.header.HeaderWriterFilter@48483c7c, org.springframework.web.filter.CorsFilter@19340f97, org.springframework.security.web.authentication.logout.LogoutFilter@697f8045, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@4ea736ed, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@f21ab38, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@25e96052, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@33e42de1, org.springframework.security.web.session.SessionManagementFilter@4e24b037, org.springframework.security.web.access.ExceptionTranslationFilter@20d0d821, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@4ed52312]
+2025-11-05 18:15:39.693  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:15:39.742  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:15:39.760  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 7.11 seconds (JVM running for 7.736)
+2025-11-05 18:16:02.458  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-05 18:16:02.458  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-05 18:16:02.459  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-05 18:16:02.612  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Meghana
+2025-11-05 18:16:02.845  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-2] c.w.m.c.RegisterAndLoginController       : Login successful for username: Meghana
+2025-11-05 18:16:07.294  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-05 18:16:07.301  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-6] c.w.m.controller.HospitalController      : Fetched 3 hospitals
+2025-11-05 18:16:11.275  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-05 18:16:11.308  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-8] c.w.m.controller.HospitalController      : Fetched 3 hospitals
+2025-11-05 18:16:13.436  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetching all hospitals
+2025-11-05 18:16:13.442  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-7] c.w.m.controller.HospitalController      : Fetched 3 hospitals
+2025-11-05 18:17:14.195  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-05 18:17:14.199  INFO 27107 --- [Thread-5] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:17:14.202  INFO 27107 --- [Thread-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2025-11-05 18:17:14.213  INFO 27107 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:14.215  INFO 27107 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-05 18:17:14.225  INFO 27107 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-05 18:17:14.318  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:17:14.319  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:17:14.458  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:17:14.474  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:17:14.560  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:17:14.561  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:17:14.561  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:17:14.568  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:17:14.568  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 248 ms
+2025-11-05 18:17:14.577  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2025-11-05 18:17:14.591  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2025-11-05 18:17:14.591  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:17:14.622  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:17:14.626  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:17:14.784  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:17:14.785  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:14.880  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:17:15.103  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@14f92151, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2b770a82, org.springframework.security.web.context.SecurityContextPersistenceFilter@32774ed, org.springframework.security.web.header.HeaderWriterFilter@15b83dac, org.springframework.web.filter.CorsFilter@64a3b2f, org.springframework.security.web.authentication.logout.LogoutFilter@7e524aac, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@1fe8ee99, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6544eb54, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3145ff0d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@67d7d7ff, org.springframework.security.web.session.SessionManagementFilter@66a22f5a, org.springframework.security.web.access.ExceptionTranslationFilter@7f9322c7, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@7bcc819]
+2025-11-05 18:17:15.151  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:17:15.159  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:17:15.162  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.868 seconds (JVM running for 103.138)
+2025-11-05 18:17:15.164  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:17:19.558  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-05 18:17:19.560  INFO 27107 --- [Thread-7] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:17:19.567  INFO 27107 --- [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:19.568  INFO 27107 --- [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2025-11-05 18:17:19.579  INFO 27107 --- [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2025-11-05 18:17:19.657  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:17:19.657  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:17:19.763  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:17:19.773  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:17:19.858  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:17:19.859  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:17:19.860  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:17:19.867  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:17:19.867  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 208 ms
+2025-11-05 18:17:19.876  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-11-05 18:17:19.887  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-11-05 18:17:19.887  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:17:19.914  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:17:19.919  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:17:20.066  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:17:20.066  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:20.163  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:17:20.322  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4304ba0c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@735fc131, org.springframework.security.web.context.SecurityContextPersistenceFilter@48bf1885, org.springframework.security.web.header.HeaderWriterFilter@2a2d9627, org.springframework.web.filter.CorsFilter@11f18b5f, org.springframework.security.web.authentication.logout.LogoutFilter@50ddb109, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@2e516762, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@470d2ff7, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@157159f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@634d6736, org.springframework.security.web.session.SessionManagementFilter@15be93c8, org.springframework.security.web.access.ExceptionTranslationFilter@3a26a376, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@1e0d9877]
+2025-11-05 18:17:20.366  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:17:20.380  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:17:20.383  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.744 seconds (JVM running for 108.358)
+2025-11-05 18:17:20.384  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:17:22.769  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-05 18:17:22.772  INFO 27107 --- [Thread-11] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:17:22.780  INFO 27107 --- [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:22.780  INFO 27107 --- [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-11-05 18:17:22.789  INFO 27107 --- [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2025-11-05 18:17:22.868  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:17:22.868  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:17:22.964  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:17:22.972  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:17:23.046  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:17:23.047  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:17:23.047  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:17:23.055  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:17:23.055  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 185 ms
+2025-11-05 18:17:23.063  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2025-11-05 18:17:23.074  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2025-11-05 18:17:23.075  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:17:23.102  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:17:23.106  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:17:23.213  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:17:23.213  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:23.322  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:17:23.468  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@295d9be2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@438c786c, org.springframework.security.web.context.SecurityContextPersistenceFilter@7dbff943, org.springframework.security.web.header.HeaderWriterFilter@bc5ec50, org.springframework.web.filter.CorsFilter@70d5e6b7, org.springframework.security.web.authentication.logout.LogoutFilter@4135eccd, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@4627ce80, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7d4dff9a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@594e3b0f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1e9f074d, org.springframework.security.web.session.SessionManagementFilter@35e5fe77, org.springframework.security.web.access.ExceptionTranslationFilter@726e5395, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@263913ab]
+2025-11-05 18:17:23.518  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:17:23.530  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:17:23.535  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.684 seconds (JVM running for 111.511)
+2025-11-05 18:17:23.537  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:17:38.942  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2025-11-05 18:17:38.947  INFO 27107 --- [Thread-15] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:17:38.955  INFO 27107 --- [Thread-15] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:38.956  INFO 27107 --- [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2025-11-05 18:17:38.964  INFO 27107 --- [Thread-15] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2025-11-05 18:17:39.046  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:17:39.046  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:17:39.146  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:17:39.155  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:17:39.227  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:17:39.228  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:17:39.228  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:17:39.235  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:17:39.235  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 188 ms
+2025-11-05 18:17:39.244  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2025-11-05 18:17:39.255  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2025-11-05 18:17:39.255  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:17:39.280  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:17:39.284  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:17:39.416  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:17:39.417  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:39.511  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:17:39.682  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@16fc5bba, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@13b28b69, org.springframework.security.web.context.SecurityContextPersistenceFilter@9f3b4f8, org.springframework.security.web.header.HeaderWriterFilter@31180e87, org.springframework.web.filter.CorsFilter@3caf1b5a, org.springframework.security.web.authentication.logout.LogoutFilter@6638ecc9, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@1c835381, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5174c687, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@33c71999, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@54274eeb, org.springframework.security.web.session.SessionManagementFilter@62e47358, org.springframework.security.web.access.ExceptionTranslationFilter@b32b94d, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@68f01206]
+2025-11-05 18:17:39.727  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:17:39.735  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:17:39.738  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.711 seconds (JVM running for 127.714)
+2025-11-05 18:17:39.739  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:17:42.132  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2025-11-05 18:17:42.135  INFO 27107 --- [Thread-19] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:17:42.142  INFO 27107 --- [Thread-19] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:42.143  INFO 27107 --- [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2025-11-05 18:17:42.146  INFO 27107 --- [Thread-19] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2025-11-05 18:17:42.229  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:17:42.229  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:17:42.321  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:17:42.330  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:17:42.397  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:17:42.398  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:17:42.398  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:17:42.402  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:17:42.402  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 172 ms
+2025-11-05 18:17:42.412  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2025-11-05 18:17:42.422  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2025-11-05 18:17:42.422  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:17:42.444  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:17:42.448  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:17:42.584  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:17:42.585  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:42.671  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:17:42.864  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@114551e6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@56ee8fe6, org.springframework.security.web.context.SecurityContextPersistenceFilter@49ff289e, org.springframework.security.web.header.HeaderWriterFilter@37193d48, org.springframework.web.filter.CorsFilter@1262ded7, org.springframework.security.web.authentication.logout.LogoutFilter@51bec4a7, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@361b5bbc, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@20fcc29a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5ef158b0, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@107f8e88, org.springframework.security.web.session.SessionManagementFilter@de643aa, org.springframework.security.web.access.ExceptionTranslationFilter@75239932, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2b752d4e]
+2025-11-05 18:17:42.908  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:17:42.915  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:17:42.918  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.706 seconds (JVM running for 130.893)
+2025-11-05 18:17:42.919  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:17:56.322  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-05 18:17:56.324  INFO 27107 --- [Thread-23] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:17:56.330  INFO 27107 --- [Thread-23] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:56.331  INFO 27107 --- [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2025-11-05 18:17:56.334  INFO 27107 --- [Thread-23] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2025-11-05 18:17:56.410  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:17:56.411  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:17:56.503  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:17:56.511  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:17:56.579  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:17:56.580  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:17:56.580  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:17:56.584  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:17:56.584  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 172 ms
+2025-11-05 18:17:56.593  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2025-11-05 18:17:56.605  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2025-11-05 18:17:56.606  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:17:56.628  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:17:56.631  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:17:56.729  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:17:56.729  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:17:56.840  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:17:56.988  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6e1b044e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@355a18fb, org.springframework.security.web.context.SecurityContextPersistenceFilter@3eaecd7f, org.springframework.security.web.header.HeaderWriterFilter@51f34e82, org.springframework.web.filter.CorsFilter@56c00baa, org.springframework.security.web.authentication.logout.LogoutFilter@4516c1f6, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@630a8eac, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3b8ca0ec, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@70406e41, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5a3b499d, org.springframework.security.web.session.SessionManagementFilter@669366b0, org.springframework.security.web.access.ExceptionTranslationFilter@790f851b, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@650d3f50]
+2025-11-05 18:17:57.029  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:17:57.037  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:17:57.041  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.644 seconds (JVM running for 145.016)
+2025-11-05 18:17:57.042  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:18:06.439  INFO 27107 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-05 18:18:06.441  INFO 27107 --- [Thread-27] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-05 18:18:06.447  INFO 27107 --- [Thread-27] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:18:06.447  INFO 27107 --- [Thread-27] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2025-11-05 18:18:06.450  INFO 27107 --- [Thread-27] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
+2025-11-05 18:18:06.536  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Starting MedicalEquipmentAndTrackingSystemApplication using Java 11.0.26 on ip-172-31-19-239 with PID 27107 (/home/ubuntu/root/server/target/classes started by ubuntu in /home/ubuntu/root/server)
+2025-11-05 18:18:06.536  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : No active profile set, falling back to 1 default profile: "default"
+2025-11-05 18:18:06.629  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05 18:18:06.639  INFO 27107 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 5 JPA repository interfaces.
+2025-11-05 18:18:06.708  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 5000 (http)
+2025-11-05 18:18:06.708  INFO 27107 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05 18:18:06.708  INFO 27107 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-11-05 18:18:06.713  INFO 27107 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05 18:18:06.713  INFO 27107 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 176 ms
+2025-11-05 18:18:06.722  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
+2025-11-05 18:18:06.731  INFO 27107 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
+2025-11-05 18:18:06.731  INFO 27107 --- [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://localhost:3306/medicalEquipmentSystemDb'
+2025-11-05 18:18:06.753  INFO 27107 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05 18:18:06.756  INFO 27107 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5Dialect
+2025-11-05 18:18:06.852  INFO 27107 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-11-05 18:18:06.853  INFO 27107 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05 18:18:06.960  WARN 27107 --- [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05 18:18:07.105  INFO 27107 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@403f8d87, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@180e4989, org.springframework.security.web.context.SecurityContextPersistenceFilter@5de5c365, org.springframework.security.web.header.HeaderWriterFilter@5f7bc2e5, org.springframework.web.filter.CorsFilter@6a3d5fe9, org.springframework.security.web.authentication.logout.LogoutFilter@733cee3d, com.wecp.medicalequipmentandtrackingsystem.jwt.JwtRequestFilter@377db887, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@31648637, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@30090614, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7a68315e, org.springframework.security.web.session.SessionManagementFilter@3567bc3, org.springframework.security.web.access.ExceptionTranslationFilter@72b3dbdd, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@87306c6]
+2025-11-05 18:18:07.147  INFO 27107 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-05 18:18:07.155  INFO 27107 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 5000 (http) with context path ''
+2025-11-05 18:18:07.158  INFO 27107 --- [restartedMain] calEquipmentAndTrackingSystemApplication : Started MedicalEquipmentAndTrackingSystemApplication in 0.642 seconds (JVM running for 155.133)
+2025-11-05 18:18:07.159  INFO 27107 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-05 18:18:12.933  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-05 18:18:12.934  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-05 18:18:12.935  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-05 18:18:12.940  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : Login attempt for username: Meghana
+2025-11-05 18:18:13.096  INFO 27107 --- [http-nio-0.0.0.0-5000-exec-1] c.w.m.c.RegisterAndLoginController       : Login successful for username: Meghana
